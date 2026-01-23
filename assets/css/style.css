@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.cv {
+    display: flex;
+    width: 100%;
+    background: #fff;
+    min-height: 100%;
+}
+
+.cv-left {
+    width: 35%;
+    background: #111;
+    color: #fff;
+    padding: 20px;
+}
+
+.cv-right {
+    width: 65%;
+    background: #fff;
+    color: #000;
+    padding: 20px;
+}
+
+.cv h1, .cv h2, .cv h3, .cv h4 {
+    margin-top: 0;
+}
+
+.cv-right h3 {
+    border-bottom: 2px solid #111;
+    padding-bottom: 5px;
+}
